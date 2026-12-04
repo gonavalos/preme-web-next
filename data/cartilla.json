@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T10:53:46.838Z",
-  "total": 333,
+  "generatedAt": "2026-12-04T17:37:32.951Z",
+  "total": 334,
   "prestadores": [
     {
       "id": 6430,
@@ -2921,6 +2921,13 @@
         "Salud Mental"
       ],
       "especialidades": [
+        "GINECOLOGIA",
+        "MEDICINA GENERAL",
+        "OBSTETRICIA",
+        "OFTALMOLOGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "PEDIATRIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
@@ -2928,47 +2935,19 @@
         "08. SALUD MENTAL",
         "CARDIOLOGIA",
         "CIRUGIA GENERAL",
-        "DERMATOLOGIA",
-        "GINECOLOGIA",
-        "MEDICINA GENERAL",
-        "OBSTETRICIA",
-        "OFTALMOLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "PEDIATRIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA"
+        "DERMATOLOGIA"
       ],
-      "especialidadesMedicas": [
-        "Alergia",
-        "Anatomia Patologica",
-        "Cardiologia",
-        "Cirugia de Cabeza y Cuello",
-        "Cirugia de Torax",
-        "Cirugia General",
-        "Dermatologia",
-        "Diabetologia",
-        "Ginecologia",
-        "Infectologia",
-        "Medicina de Emergencias",
-        "Medicina Familiar",
-        "Medicina Interna",
-        "Obstetricia",
-        "Oncologia",
-        "Otorrinolaringologia (O.R.L.)",
-        "Pediatria",
-        "Traumatologia y Ortopedia",
-        "Urologia",
-        "Vascular Periferico"
-      ],
+      "especialidadesMedicas": [],
       "plan": [
         "Plan Coral",
         "Plan Integral",
         "Plan Máximo"
       ],
-      "ciudad": "Santa Rosa de Rio Primero",
-      "direccion": "Luis R. García 589",
-      "telefono": "03574-480842",
-      "lat": -31.1531992,
-      "lng": -63.4070467,
+      "ciudad": "Arroyito",
+      "direccion": "Rivadavia 339",
+      "telefono": "03576-453605",
+      "lat": -31.4200889,
+      "lng": -63.0498815,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -6410,6 +6389,29 @@
       "ordenPrioridad": 9999
     },
     {
+      "id": 14939,
+      "nombre": "FUNDACION PARA EL PROGRESO DE LA MEDICINA",
+      "tipo": "Laboratorios",
+      "tipos": [
+        "Laboratorios"
+      ],
+      "especialidades": [
+        "05. LABORATORIO",
+        "BIOQUIMICOS"
+      ],
+      "especialidadesMedicas": [],
+      "plan": [
+        "Plan Máximo"
+      ],
+      "ciudad": "Villa Carlos Paz",
+      "direccion": "Tucumán 98",
+      "telefono": "3541 223718",
+      "lat": null,
+      "lng": null,
+      "destacado": false,
+      "ordenPrioridad": 9999
+    },
+    {
       "id": 6376,
       "nombre": "FUNDACION PARA EL PROGRESO DE LA MEDICINA",
       "tipo": "Instituciones y Centros Médicos",
@@ -6430,29 +6432,6 @@
       "telefono": "WP 351 3030722",
       "lat": -31.4113833,
       "lng": -64.19633619999999,
-      "destacado": false,
-      "ordenPrioridad": 9999
-    },
-    {
-      "id": 14939,
-      "nombre": "FUNDACION PARA EL PROGRESO DE LA MEDICINA",
-      "tipo": "Laboratorios",
-      "tipos": [
-        "Laboratorios"
-      ],
-      "especialidades": [
-        "05. LABORATORIO",
-        "BIOQUIMICOS"
-      ],
-      "especialidadesMedicas": [],
-      "plan": [
-        "Plan Máximo"
-      ],
-      "ciudad": "Villa Carlos Paz",
-      "direccion": "Tucumán 98",
-      "telefono": "3541 223718",
-      "lat": null,
-      "lng": null,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -7376,6 +7355,7 @@
         "Infectologia",
         "Inmunologia",
         "Medicina Interna",
+        "Neumonologia",
         "Neurocirugia",
         "Neurologia",
         "Neurologia Infantil",
@@ -7399,6 +7379,42 @@
       "telefono": "0810 444 2242",
       "lat": -31.4094373,
       "lng": -64.1929062,
+      "destacado": false,
+      "ordenPrioridad": 9999
+    },
+    {
+      "id": 15517,
+      "nombre": "INSTITUTO CONCI CARPINELLA S.R.L.",
+      "tipo": "Instituciones y Centros Médicos",
+      "tipos": [
+        "Instituciones y Centros Médicos",
+        "Diagnóstico por Imágenes",
+        "Salud Mental"
+      ],
+      "especialidades": [
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "08. SALUD MENTAL",
+        "CARDIOLOGIA",
+        "CIRUGIA GENERAL",
+        "GINECOLOGIA",
+        "MEDICINA GENERAL",
+        "NEUMONOLOGIA",
+        "NEUROCIRUGIA",
+        "OFTALMOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA"
+      ],
+      "especialidadesMedicas": [],
+      "plan": [
+        "Plan Coral",
+        "Plan Integral",
+        "Plan Máximo"
+      ],
+      "ciudad": "Villa Carlos Paz",
+      "direccion": "Av. San Martín 1727",
+      "telefono": "03541 291314",
+      "lat": null,
+      "lng": null,
       "destacado": false,
       "ordenPrioridad": 9999
     },
