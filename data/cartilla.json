@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:22:34.835Z",
+  "generatedAt": "2026-12-08T21:03:09.881Z",
   "total": 334,
   "prestadores": [
     {
@@ -2625,30 +2625,6 @@
       "ordenPrioridad": 9999
     },
     {
-      "id": 13341,
-      "nombre": "CLINICA DE OJOS REYES GIOBELLINA",
-      "tipo": "Instituciones y Centros Médicos",
-      "tipos": [
-        "Instituciones y Centros Médicos"
-      ],
-      "especialidades": [
-        "OFTALMOLOGIA"
-      ],
-      "especialidadesMedicas": [],
-      "plan": [
-        "Plan Coral",
-        "Plan Integral",
-        "Plan Máximo"
-      ],
-      "ciudad": "Villa Allende",
-      "direccion": "Dean Funes 915",
-      "telefono": "08105550034",
-      "lat": -31.2877109,
-      "lng": -64.2935005,
-      "destacado": false,
-      "ordenPrioridad": 9999
-    },
-    {
       "id": 15387,
       "nombre": "CLINICA DE OJOS REYES GIOBELLINA",
       "tipo": "Instituciones y Centros Médicos",
@@ -2669,6 +2645,30 @@
       "telefono": "08105550034",
       "lat": null,
       "lng": null,
+      "destacado": false,
+      "ordenPrioridad": 9999
+    },
+    {
+      "id": 13341,
+      "nombre": "CLINICA DE OJOS REYES GIOBELLINA",
+      "tipo": "Instituciones y Centros Médicos",
+      "tipos": [
+        "Instituciones y Centros Médicos"
+      ],
+      "especialidades": [
+        "OFTALMOLOGIA"
+      ],
+      "especialidadesMedicas": [],
+      "plan": [
+        "Plan Coral",
+        "Plan Integral",
+        "Plan Máximo"
+      ],
+      "ciudad": "Villa Allende",
+      "direccion": "Dean Funes 915",
+      "telefono": "08105550034",
+      "lat": -31.2877109,
+      "lng": -64.2935005,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -2921,13 +2921,6 @@
         "Salud Mental"
       ],
       "especialidades": [
-        "GINECOLOGIA",
-        "MEDICINA GENERAL",
-        "OBSTETRICIA",
-        "OFTALMOLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "PEDIATRIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
@@ -2935,19 +2928,47 @@
         "08. SALUD MENTAL",
         "CARDIOLOGIA",
         "CIRUGIA GENERAL",
-        "DERMATOLOGIA"
+        "DERMATOLOGIA",
+        "GINECOLOGIA",
+        "MEDICINA GENERAL",
+        "OBSTETRICIA",
+        "OFTALMOLOGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "PEDIATRIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA"
       ],
-      "especialidadesMedicas": [],
+      "especialidadesMedicas": [
+        "Alergia",
+        "Anatomia Patologica",
+        "Cardiologia",
+        "Cirugia de Cabeza y Cuello",
+        "Cirugia de Torax",
+        "Cirugia General",
+        "Dermatologia",
+        "Diabetologia",
+        "Ginecologia",
+        "Infectologia",
+        "Medicina de Emergencias",
+        "Medicina Familiar",
+        "Medicina Interna",
+        "Obstetricia",
+        "Oncologia",
+        "Otorrinolaringologia (O.R.L.)",
+        "Pediatria",
+        "Traumatologia y Ortopedia",
+        "Urologia",
+        "Vascular Periferico"
+      ],
       "plan": [
         "Plan Coral",
         "Plan Integral",
         "Plan Máximo"
       ],
-      "ciudad": "Arroyito",
-      "direccion": "Rivadavia 339",
-      "telefono": "03576-453605",
-      "lat": -31.4200889,
-      "lng": -63.0498815,
+      "ciudad": "Santa Rosa de Rio Primero",
+      "direccion": "Luis R. García 589",
+      "telefono": "03574-480842",
+      "lat": -31.1531992,
+      "lng": -63.4070467,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -6412,30 +6433,6 @@
       "ordenPrioridad": 9999
     },
     {
-      "id": 6376,
-      "nombre": "FUNDACION PARA EL PROGRESO DE LA MEDICINA",
-      "tipo": "Instituciones y Centros Médicos",
-      "tipos": [
-        "Laboratorios",
-        "Instituciones y Centros Médicos"
-      ],
-      "especialidades": [
-        "05. LABORATORIO",
-        "BIOQUIMICOS"
-      ],
-      "especialidadesMedicas": [],
-      "plan": [
-        "Plan Máximo"
-      ],
-      "ciudad": "Cordoba",
-      "direccion": "9 DE JULIO 941, Piso 1",
-      "telefono": "WP 351 3030722",
-      "lat": -31.4113833,
-      "lng": -64.19633619999999,
-      "destacado": false,
-      "ordenPrioridad": 9999
-    },
-    {
       "id": 15064,
       "nombre": "FUNDACION PARA EL PROGRESO DE LA MEDICINA",
       "tipo": "Laboratorios",
@@ -6524,6 +6521,30 @@
       "telefono": "351 3030 722",
       "lat": null,
       "lng": null,
+      "destacado": false,
+      "ordenPrioridad": 9999
+    },
+    {
+      "id": 6376,
+      "nombre": "FUNDACION PARA EL PROGRESO DE LA MEDICINA",
+      "tipo": "Instituciones y Centros Médicos",
+      "tipos": [
+        "Laboratorios",
+        "Instituciones y Centros Médicos"
+      ],
+      "especialidades": [
+        "05. LABORATORIO",
+        "BIOQUIMICOS"
+      ],
+      "especialidadesMedicas": [],
+      "plan": [
+        "Plan Máximo"
+      ],
+      "ciudad": "Cordoba",
+      "direccion": "9 DE JULIO 941, Piso 1",
+      "telefono": "WP 351 3030722",
+      "lat": -31.4113833,
+      "lng": -64.19633619999999,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -7293,6 +7314,42 @@
       "ordenPrioridad": 9999
     },
     {
+      "id": 15517,
+      "nombre": "INSTITUTO CONCI CARPINELLA S.R.L.",
+      "tipo": "Instituciones y Centros Médicos",
+      "tipos": [
+        "Instituciones y Centros Médicos",
+        "Diagnóstico por Imágenes",
+        "Salud Mental"
+      ],
+      "especialidades": [
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "08. SALUD MENTAL",
+        "CARDIOLOGIA",
+        "CIRUGIA GENERAL",
+        "GINECOLOGIA",
+        "MEDICINA GENERAL",
+        "NEUMONOLOGIA",
+        "NEUROCIRUGIA",
+        "OFTALMOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA"
+      ],
+      "especialidadesMedicas": [],
+      "plan": [
+        "Plan Coral",
+        "Plan Integral",
+        "Plan Máximo"
+      ],
+      "ciudad": "Villa Carlos Paz",
+      "direccion": "Av. San Martín 1727",
+      "telefono": "03541 291314",
+      "lat": null,
+      "lng": null,
+      "destacado": false,
+      "ordenPrioridad": 9999
+    },
+    {
       "id": 3792,
       "nombre": "INSTITUTO CONCI CARPINELLA S.R.L.",
       "tipo": "Instituciones y Centros Médicos",
@@ -7379,42 +7436,6 @@
       "telefono": "0810 444 2242",
       "lat": -31.4094373,
       "lng": -64.1929062,
-      "destacado": false,
-      "ordenPrioridad": 9999
-    },
-    {
-      "id": 15517,
-      "nombre": "INSTITUTO CONCI CARPINELLA S.R.L.",
-      "tipo": "Instituciones y Centros Médicos",
-      "tipos": [
-        "Instituciones y Centros Médicos",
-        "Diagnóstico por Imágenes",
-        "Salud Mental"
-      ],
-      "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "08. SALUD MENTAL",
-        "CARDIOLOGIA",
-        "CIRUGIA GENERAL",
-        "GINECOLOGIA",
-        "MEDICINA GENERAL",
-        "NEUMONOLOGIA",
-        "NEUROCIRUGIA",
-        "OFTALMOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA"
-      ],
-      "especialidadesMedicas": [],
-      "plan": [
-        "Plan Coral",
-        "Plan Integral",
-        "Plan Máximo"
-      ],
-      "ciudad": "Villa Carlos Paz",
-      "direccion": "Av. San Martín 1727",
-      "telefono": "03541 291314",
-      "lat": null,
-      "lng": null,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -7934,30 +7955,6 @@
       "ordenPrioridad": 9999
     },
     {
-      "id": 13456,
-      "nombre": "LABORATORIOS BIOCON S.A.",
-      "tipo": "Laboratorios",
-      "tipos": [
-        "Laboratorios"
-      ],
-      "especialidades": [
-        "05. LABORATORIO"
-      ],
-      "especialidadesMedicas": [],
-      "plan": [
-        "Plan Coral",
-        "Plan Integral",
-        "Plan Máximo"
-      ],
-      "ciudad": "Cordoba",
-      "direccion": "SAN JOSE DE CALASANZ 258, Piso 1",
-      "telefono": "3515524304",
-      "lat": -31.4153778,
-      "lng": -64.1972385,
-      "destacado": false,
-      "ordenPrioridad": 9999
-    },
-    {
       "id": 14215,
       "nombre": "LABORATORIOS BIOCON S.A.",
       "tipo": "Laboratorios",
@@ -8003,6 +8000,30 @@
       "telefono": "3515524304",
       "lat": null,
       "lng": null,
+      "destacado": false,
+      "ordenPrioridad": 9999
+    },
+    {
+      "id": 13456,
+      "nombre": "LABORATORIOS BIOCON S.A.",
+      "tipo": "Laboratorios",
+      "tipos": [
+        "Laboratorios"
+      ],
+      "especialidades": [
+        "05. LABORATORIO"
+      ],
+      "especialidadesMedicas": [],
+      "plan": [
+        "Plan Coral",
+        "Plan Integral",
+        "Plan Máximo"
+      ],
+      "ciudad": "Cordoba",
+      "direccion": "SAN JOSE DE CALASANZ 258, Piso 1",
+      "telefono": "3515524304",
+      "lat": -31.4153778,
+      "lng": -64.1972385,
       "destacado": false,
       "ordenPrioridad": 9999
     },
