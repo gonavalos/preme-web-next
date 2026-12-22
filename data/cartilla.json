@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:30:15.460Z",
+  "generatedAt": "2026-12-22T16:24:45.242Z",
   "total": 334,
   "prestadores": [
     {
@@ -2914,13 +2914,19 @@
       "nombre": "CLINICA PRIVADA CENTRAL OSPIA",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Instituciones y Centros Médicos",
-        "Diagnóstico por Imágenes",
         "Laboratorios",
         "Fisioterapia y Kinesiología",
-        "Salud Mental"
+        "Salud Mental",
+        "Instituciones y Centros Médicos",
+        "Diagnóstico por Imágenes"
       ],
       "especialidades": [
+        "05. LABORATORIO",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "08. SALUD MENTAL",
+        "CARDIOLOGIA",
+        "CIRUGIA GENERAL",
+        "DERMATOLOGIA",
         "GINECOLOGIA",
         "MEDICINA GENERAL",
         "OBSTETRICIA",
@@ -2929,25 +2935,40 @@
         "PEDIATRIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "05. LABORATORIO",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "08. SALUD MENTAL",
-        "CARDIOLOGIA",
-        "CIRUGIA GENERAL",
-        "DERMATOLOGIA"
+        "04. DIAGNOSTICO POR IMAGENES"
       ],
-      "especialidadesMedicas": [],
+      "especialidadesMedicas": [
+        "Alergia",
+        "Anatomia Patologica",
+        "Cardiologia",
+        "Cirugia de Cabeza y Cuello",
+        "Cirugia de Torax",
+        "Cirugia General",
+        "Dermatologia",
+        "Diabetologia",
+        "Ginecologia",
+        "Infectologia",
+        "Medicina de Emergencias",
+        "Medicina Familiar",
+        "Medicina Interna",
+        "Obstetricia",
+        "Oncologia",
+        "Otorrinolaringologia (O.R.L.)",
+        "Pediatria",
+        "Traumatologia y Ortopedia",
+        "Urologia",
+        "Vascular Periferico"
+      ],
       "plan": [
         "Plan Coral",
         "Plan Integral",
         "Plan Máximo"
       ],
-      "ciudad": "Arroyito",
-      "direccion": "Rivadavia 339",
-      "telefono": "03576-453605",
-      "lat": -31.4200889,
-      "lng": -63.0498815,
+      "ciudad": "Santa Rosa de Rio Primero",
+      "direccion": "Luis R. García 589",
+      "telefono": "03574-480842",
+      "lat": -31.1531992,
+      "lng": -63.4070467,
       "destacado": false,
       "ordenPrioridad": 9999
     },
