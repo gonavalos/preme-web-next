@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:01:40.593Z",
+  "generatedAt": "2026-12-25T16:10:21.650Z",
   "total": 334,
   "prestadores": [
     {
@@ -31,21 +31,21 @@
         "REUMATOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
         "UROLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "ALERGIA",
+        "CARDIOLOGIA",
         "CIRUGIA CARDIOVASCULAR",
         "CIRUGIA DE CABEZA Y CUELLO",
+        "CLINICA MEDICA",
         "DERMATOLOGIA",
         "GINECOLOGIA",
         "HEMATOLOGIA",
         "NEFROLOGIA",
         "NEUROCIRUGIA",
         "OFTALMOLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "QUEMADOS",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
         "ONCOLOGIA",
-        "ALERGIA",
-        "CARDIOLOGIA",
-        "CLINICA MEDICA"
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "QUEMADOS"
       ],
       "especialidadesMedicas": [
         "Endoscopia Diagnostica",
@@ -74,35 +74,35 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "NEUROLOGIA",
-        "ONCOLOGIA",
-        "PEDIATRIA",
-        "QUEMADOS",
-        "REUMATOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
+        "UROLOGIA",
+        "INFECTOLOGIA",
+        "NEFROLOGIA",
+        "NEUROLOGIA",
+        "OBSTETRICIA",
+        "OFTALMOLOGIA",
+        "ONCOLOGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "QUEMADOS",
+        "CIRUGIA DE CABEZA Y CUELLO",
+        "CIRUGIA DE TORAX",
         "CIRUGIA GENERAL",
-        "CLINICA MEDICA",
-        "DERMATOLOGIA",
         "DIABETOLOGIA",
         "ENDOCRINOLOGIA",
-        "HEMATOLOGIA",
-        "INFECTOLOGIA",
-        "NEUMONOLOGIA",
+        "GINECOLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
         "ALERGIA",
         "ANESTESISTA",
         "CARDIOLOGIA",
-        "CIRUGIA DE CABEZA Y CUELLO",
-        "CIRUGIA DE TORAX",
+        "HEMATOLOGIA",
+        "NEUMONOLOGIA",
+        "PEDIATRIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "UROLOGIA",
-        "NEFROLOGIA",
-        "OFTALMOLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
         "CIRUGIA CARDIOVASCULAR",
-        "GINECOLOGIA",
-        "OBSTETRICIA"
+        "CLINICA MEDICA",
+        "DERMATOLOGIA",
+        "REUMATOLOGIA"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -157,18 +157,15 @@
         "CIRUGIA GENERAL",
         "DIABETOLOGIA",
         "FLEBOLOGIA",
-        "ONCOLOGIA",
-        "REUMATOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
         "DERMATOLOGIA",
         "ENDOSCOPIA DIAGNOSTICA",
         "HEMODINAMIA",
         "UROLOGIA",
+        "ONCOLOGIA",
+        "REUMATOLOGIA",
         "ALERGIA",
         "CARDIOLOGIA",
-        "05. LABORATORIO",
-        "GINECOLOGIA",
-        "HEMATOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "CLINICA MEDICA",
         "FONOAUDIOLOGIA",
         "GASTROENTEROLOGIA",
@@ -176,6 +173,9 @@
         "NEUMONOLOGIA",
         "NEUROCIRUGIA",
         "VASCULAR PERIFERICO",
+        "05. LABORATORIO",
+        "GINECOLOGIA",
+        "HEMATOLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "CIRUGIA DE CABEZA Y CUELLO",
         "ENDOCRINOLOGIA",
@@ -285,39 +285,39 @@
         "Fisioterapia y Kinesiología"
       ],
       "especialidades": [
-        "NEUMONOLOGIA PEDIATRICA",
+        "REUMATOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "UROLOGIA",
+        "VASCULAR PERIFERICO",
         "NEUROCIRUGIA",
         "NEUROCIRUGIA INFANTIL",
+        "NEUROLOGIA",
         "NUTRICION",
         "OFTALMOLOGIA",
         "ONCOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "PEDIATRIA",
-        "REUMATOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
-        "UROLOGIA",
-        "VASCULAR PERIFERICO",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "05. LABORATORIO",
-        "CARDIOLOGIA",
-        "CARDIOLOGIA PEDIATRICA",
-        "CIRUGIA DE CABEZA Y CUELLO",
-        "CLINICA MEDICA",
-        "DERMATOLOGIA",
-        "FONOAUDIOLOGIA",
+        "GASTROENTEROLOGIA",
         "GINECOLOGIA",
         "HEMATOLOGIA",
         "HEMODINAMIA",
         "INFECTOLOGIA",
         "NEFROLOGIA",
         "NEUMONOLOGIA",
-        "GASTROENTEROLOGIA",
-        "NEUROLOGIA",
+        "NEUMONOLOGIA PEDIATRICA",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "05. LABORATORIO",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "ALERGIA",
+        "CARDIOLOGIA",
+        "CARDIOLOGIA PEDIATRICA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "CIRUGIA DE CABEZA Y CUELLO",
         "CIRUGIA DE TORAX",
+        "CLINICA MEDICA",
+        "DERMATOLOGIA",
         "ENDOCRINOLOGIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS"
+        "FONOAUDIOLOGIA"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -380,8 +380,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "05. LABORATORIO",
-        "BIOQUIMICOS"
+        "BIOQUIMICOS",
+        "05. LABORATORIO"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -734,8 +734,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "BIOQUIMICOS",
-        "05. LABORATORIO"
+        "05. LABORATORIO",
+        "BIOQUIMICOS"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -808,8 +808,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "05. LABORATORIO",
-        "BIOQUIMICOS"
+        "BIOQUIMICOS",
+        "05. LABORATORIO"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -836,13 +836,13 @@
       ],
       "especialidades": [
         "UROLOGIA",
-        "ANATOMIA PATOLOGICA",
-        "CARDIOLOGIA",
-        "NEUROLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
-        "BIOQUIMICOS"
+        "BIOQUIMICOS",
+        "ANATOMIA PATOLOGICA",
+        "CARDIOLOGIA",
+        "NEUROLOGIA"
       ],
       "especialidadesMedicas": [
         "Cardiologia",
@@ -925,13 +925,13 @@
         "Salud Mental"
       ],
       "especialidades": [
-        "BIOQUIMICOS",
-        "CLINICA MEDICA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "05. LABORATORIO",
         "NUTRICION",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
         "08. SALUD MENTAL",
+        "BIOQUIMICOS",
+        "CLINICA MEDICA",
         "CARDIOLOGIA"
       ],
       "especialidadesMedicas": [
@@ -955,15 +955,15 @@
       "nombre": "CENTRO DE ATENCION JESUS MARIA - SANATORIO CAROYA",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
+        "Laboratorios",
         "Instituciones y Centros Médicos",
         "Diagnóstico por Imágenes",
         "Fisioterapia y Kinesiología",
-        "Laboratorios",
         "Salud Mental"
       ],
       "especialidades": [
-        "CLINICA MEDICA",
-        "DERMATOLOGIA",
+        "05. LABORATORIO",
+        "PSICOLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
@@ -971,9 +971,6 @@
         "GINECOLOGIA",
         "NEUROLOGIA",
         "OFTALMOLOGIA",
-        "05. LABORATORIO",
-        "PSICOLOGIA",
-        "CIRUGIA GENERAL",
         "08. SALUD MENTAL",
         "BIOQUIMICOS",
         "CARDIOLOGIA",
@@ -982,6 +979,9 @@
         "PEDIATRIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
         "UROLOGIA",
+        "CLINICA MEDICA",
+        "DERMATOLOGIA",
+        "CIRUGIA GENERAL",
         "ALERGIA",
         "FISIATRIA"
       ],
@@ -1053,18 +1053,18 @@
       "nombre": "CENTRO DE REHABILITACION KINESIS",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Salud Mental",
+        "Fisioterapia y Kinesiología",
         "Instituciones y Centros Médicos",
-        "Fisioterapia y Kinesiología"
+        "Salud Mental"
       ],
       "especialidades": [
-        "08. SALUD MENTAL",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "OFTALMOLOGIA",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "NUTRICION",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "08. SALUD MENTAL",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "OFTALMOLOGIA",
         "CLINICA MEDICA",
         "DERMATOLOGIA"
       ],
@@ -1118,8 +1118,8 @@
         "Diagnóstico por Imágenes"
       ],
       "especialidades": [
-        "CARDIOLOGIA",
         "ANATOMIA PATOLOGICA",
+        "CARDIOLOGIA",
         "04. DIAGNOSTICO POR IMAGENES"
       ],
       "especialidadesMedicas": [
@@ -1144,19 +1144,19 @@
       "nombre": "CENTRO MEDICO 25 DE MAYO",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Instituciones y Centros Médicos",
-        "Diagnóstico por Imágenes"
+        "Diagnóstico por Imágenes",
+        "Instituciones y Centros Médicos"
       ],
       "especialidades": [
+        "04. DIAGNOSTICO POR IMAGENES",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "ENDOCRINOLOGIA",
         "PEDIATRIA",
-        "04. DIAGNOSTICO POR IMAGENES",
+        "GINECOLOGIA",
         "CIRUGIA GENERAL",
         "CARDIOLOGIA",
         "MEDICINA GENERAL",
-        "NUTRICION",
-        "GINECOLOGIA"
+        "NUTRICION"
       ],
       "especialidadesMedicas": [
         "Cardiologia",
@@ -1184,34 +1184,34 @@
       "nombre": "CENTRO MEDICO ARANDU",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
+        "Salud Mental",
         "Instituciones y Centros Médicos",
-        "Diagnóstico por Imágenes",
         "Fisioterapia y Kinesiología",
-        "Salud Mental"
+        "Diagnóstico por Imágenes"
       ],
       "especialidades": [
-        "ANATOMIA PATOLOGICA",
-        "CIRUGIA GENERAL",
-        "DERMATOLOGIA",
-        "GINECOLOGIA",
-        "OFTALMOLOGIA",
-        "NUTRICION",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "ALERGIA",
-        "MEDICINA FAMILIAR",
-        "NEONATOLOGIA",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "GASTROENTEROLOGIA",
-        "NEUROLOGIA",
+        "08. SALUD MENTAL",
+        "CLINICA MEDICA",
+        "ENDOCRINOLOGIA",
         "FLEBOLOGIA",
         "FONOAUDIOLOGIA",
         "MEDICINA GENERAL",
         "NEUMONOLOGIA",
         "PEDIATRIA",
-        "08. SALUD MENTAL",
-        "CLINICA MEDICA",
-        "ENDOCRINOLOGIA",
+        "NUTRICION",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "GASTROENTEROLOGIA",
+        "NEUROLOGIA",
+        "ANATOMIA PATOLOGICA",
+        "CIRUGIA GENERAL",
+        "DERMATOLOGIA",
+        "GINECOLOGIA",
+        "OFTALMOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "ALERGIA",
+        "MEDICINA FAMILIAR",
+        "NEONATOLOGIA",
         "CARDIOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "PSICOLOGIA",
@@ -1261,11 +1261,11 @@
         "NEUROLOGIA",
         "GASTROENTEROLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
+        "MEDICINA FAMILIAR",
         "ALERGIA",
         "CLINICA MEDICA",
         "ENDOCRINOLOGIA",
         "NEUMONOLOGIA",
-        "MEDICINA FAMILIAR",
         "FLEBOLOGIA",
         "INMUNOLOGIA"
       ],
@@ -1309,22 +1309,22 @@
         "Salud Mental"
       ],
       "especialidades": [
-        "ANATOMIA PATOLOGICA",
         "CARDIOLOGIA",
         "GINECOLOGIA",
         "NEUROLOGIA",
         "PSICOLOGIA",
-        "DERMATOLOGIA",
-        "NUTRICION",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "CLINICA MEDICA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "OFTALMOLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
         "GASTROENTEROLOGIA",
         "NEONATOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "CLINICA MEDICA",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "OFTALMOLOGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "ANATOMIA PATOLOGICA",
+        "DERMATOLOGIA",
+        "NUTRICION",
         "05. LABORATORIO",
         "08. SALUD MENTAL",
         "BIOQUIMICOS",
@@ -1371,22 +1371,22 @@
       "especialidades": [
         "CLINICA MEDICA",
         "PEDIATRIA",
+        "ANATOMIA PATOLOGICA",
+        "FONOAUDIOLOGIA",
+        "GASTROENTEROLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "08. SALUD MENTAL",
+        "DERMATOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "GINECOLOGIA",
         "CARDIOLOGIA",
         "CIRUGIA GENERAL",
         "ENDOCRINOLOGIA",
         "OFTALMOLOGIA",
-        "08. SALUD MENTAL",
-        "DERMATOLOGIA",
         "NUTRICION",
         "PSICOLOGIA",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "MEDICINA INTERNA",
-        "ANATOMIA PATOLOGICA",
-        "FONOAUDIOLOGIA",
-        "GASTROENTEROLOGIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "GINECOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA"
+        "MEDICINA INTERNA"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -1415,23 +1415,22 @@
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
         "Instituciones y Centros Médicos",
-        "Fisioterapia y Kinesiología",
         "Diagnóstico por Imágenes",
+        "Fisioterapia y Kinesiología",
         "Laboratorios",
         "Salud Mental"
       ],
       "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "PSIQUIATRIA",
-        "CLINICA MEDICA",
+        "PSICOLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "CARDIOLOGIA",
         "ENDOCRINOLOGIA",
         "GINECOLOGIA",
         "MEDICINA GENERAL",
         "OFTALMOLOGIA",
-        "PSICOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "PSIQUIATRIA",
         "05. LABORATORIO",
         "08. SALUD MENTAL",
         "ANATOMIA PATOLOGICA",
@@ -1439,6 +1438,7 @@
         "FONOAUDIOLOGIA",
         "PEDIATRIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
+        "CLINICA MEDICA",
         "BIOQUIMICOS",
         "FLEBOLOGIA",
         "NUTRICION"
@@ -1484,9 +1484,6 @@
         "GASTROENTEROLOGIA PEDIATRICA",
         "OBSTETRICIA",
         "OFTALMOLOGIA",
-        "INMUNOLOGIA",
-        "NEONATOLOGIA",
-        "NEUROLOGIA",
         "DIABETOLOGIA",
         "ANATOMIA PATOLOGICA",
         "CLINICA MEDICA",
@@ -1500,6 +1497,9 @@
         "CARDIOLOGIA",
         "DERMATOLOGIA",
         "REUMATOLOGIA",
+        "INMUNOLOGIA",
+        "NEONATOLOGIA",
+        "NEUROLOGIA",
         "FONOAUDIOLOGIA",
         "GINECOLOGIA",
         "NUTRICION",
@@ -1526,12 +1526,12 @@
       "nombre": "CENTRO MEDICO ITALMED GÜEMES",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Instituciones y Centros Médicos",
-        "Fisioterapia y Kinesiología"
+        "Fisioterapia y Kinesiología",
+        "Instituciones y Centros Médicos"
       ],
       "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "06. FISIOTERAPIA Y KINESIOLOGIA"
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -1557,14 +1557,14 @@
         "Salud Mental"
       ],
       "especialidades": [
-        "CLINICA MEDICA",
-        "NUTRICION",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "REUMATOLOGIA",
+        "CLINICA MEDICA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "08. SALUD MENTAL",
-        "PEDIATRIA"
+        "PEDIATRIA",
+        "NUTRICION"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -1587,14 +1587,19 @@
       "tipos": [
         "Salud Mental",
         "Instituciones y Centros Médicos",
-        "Laboratorios",
-        "Fisioterapia y Kinesiología"
+        "Fisioterapia y Kinesiología",
+        "Laboratorios"
       ],
       "especialidades": [
         "08. SALUD MENTAL",
         "ANATOMIA PATOLOGICA",
         "CIRUGIA GENERAL",
         "OBSTETRICIA",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "NEUROLOGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "PSICOLOGIA",
+        "UROLOGIA",
         "DERMATOLOGIA",
         "GASTROENTEROLOGIA",
         "NEUMONOLOGIA",
@@ -1607,12 +1612,7 @@
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "DIABETOLOGIA",
         "GINECOLOGIA",
-        "OFTALMOLOGIA",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "NEUROLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "PSICOLOGIA",
-        "UROLOGIA"
+        "OFTALMOLOGIA"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -1633,18 +1633,18 @@
       "nombre": "CENTRO MEDICO PRIVADO \"DR. RICARDO A. GARCIA\"",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Laboratorios",
+        "Fisioterapia y Kinesiología",
         "Instituciones y Centros Médicos",
-        "Fisioterapia y Kinesiología"
+        "Laboratorios"
       ],
       "especialidades": [
-        "05. LABORATORIO",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "CIRUGIA GENERAL",
+        "CLINICA MEDICA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "CARDIOLOGIA",
         "GINECOLOGIA",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "CLINICA MEDICA",
-        "CIRUGIA GENERAL",
+        "05. LABORATORIO",
         "DERMATOLOGIA",
         "GASTROENTEROLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA"
@@ -1680,13 +1680,13 @@
       ],
       "especialidades": [
         "05. LABORATORIO",
-        "CARDIOLOGIA",
-        "MEDICINA GENERAL",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
         "CIRUGIA GENERAL",
         "BIOQUIMICOS",
         "PEDIATRIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "06. FISIOTERAPIA Y KINESIOLOGIA"
+        "CARDIOLOGIA",
+        "MEDICINA GENERAL"
       ],
       "especialidadesMedicas": [
         "Ginecologia",
@@ -1714,16 +1714,16 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "CARDIOLOGIA",
-        "PEDIATRIA",
+        "GINECOLOGIA",
+        "OFTALMOLOGIA",
+        "ANATOMIA PATOLOGICA",
+        "NUTRICION",
         "05. LABORATORIO",
         "CIRUGIA GENERAL",
         "MEDICINA INTERNA",
-        "ANATOMIA PATOLOGICA",
-        "NUTRICION",
-        "GINECOLOGIA",
-        "OFTALMOLOGIA"
+        "CARDIOLOGIA",
+        "PEDIATRIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS"
       ],
       "especialidadesMedicas": [
         "Cardiologia",
@@ -1756,19 +1756,18 @@
       "nombre": "CENTRO MEDICO PRIVADO SAN ANDRES SRL",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Instituciones y Centros Médicos",
         "Laboratorios",
+        "Instituciones y Centros Médicos",
         "Salud Mental",
         "Fisioterapia y Kinesiología"
       ],
       "especialidades": [
-        "GINECOLOGIA",
-        "NEUROCIRUGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
         "05. LABORATORIO",
         "CARDIOLOGIA",
         "MEDICINA GENERAL",
+        "08. SALUD MENTAL",
+        "ENDOCRINOLOGIA",
+        "NUTRICION",
         "BIOQUIMICOS",
         "CIRUGIA GENERAL",
         "CLINICA MEDICA",
@@ -1779,9 +1778,10 @@
         "MEDICINA INTERNA",
         "NEUROLOGIA",
         "UROLOGIA",
-        "08. SALUD MENTAL",
-        "ENDOCRINOLOGIA",
-        "NUTRICION",
+        "GINECOLOGIA",
+        "NEUROCIRUGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "NEUMONOLOGIA",
@@ -1857,8 +1857,8 @@
         "Instituciones y Centros Médicos"
       ],
       "especialidades": [
-        "MEDICINA GENERAL",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "MEDICINA GENERAL",
         "CLINICA MEDICA"
       ],
       "especialidadesMedicas": [
@@ -1884,9 +1884,9 @@
       "tipos": [
         "Instituciones y Centros Médicos",
         "Salud Mental",
+        "Fisioterapia y Kinesiología",
         "Diagnóstico por Imágenes",
-        "Laboratorios",
-        "Fisioterapia y Kinesiología"
+        "Laboratorios"
       ],
       "especialidades": [
         "ANATOMIA PATOLOGICA",
@@ -1894,9 +1894,6 @@
         "DERMATOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "UROLOGIA",
-        "GINECOLOGIA",
-        "OFTALMOLOGIA",
-        "PSICOLOGIA",
         "PEDIATRIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
         "08. SALUD MENTAL",
@@ -1904,6 +1901,10 @@
         "INMUNOLOGIA",
         "OBSTETRICIA",
         "ENDOCRINOLOGIA",
+        "GINECOLOGIA",
+        "OFTALMOLOGIA",
+        "PSICOLOGIA",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
@@ -1912,7 +1913,6 @@
         "NEUROLOGIA",
         "NUTRICION",
         "CIRUGIA GENERAL",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
         "CLINICA MEDICA"
       ],
       "especialidadesMedicas": [
@@ -1955,19 +1955,19 @@
       "tipos": [
         "Instituciones y Centros Médicos",
         "Laboratorios",
-        "Fisioterapia y Kinesiología",
-        "Diagnóstico por Imágenes"
+        "Diagnóstico por Imágenes",
+        "Fisioterapia y Kinesiología"
       ],
       "especialidades": [
         "ANATOMIA PATOLOGICA",
         "CLINICA MEDICA",
         "GASTROENTEROLOGIA",
         "05. LABORATORIO",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "NUTRICION",
         "PEDIATRIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
         "BIOQUIMICOS",
         "CARDIOLOGIA",
         "GINECOLOGIA",
@@ -2001,21 +2001,21 @@
       "nombre": "CENTRO MEDICO VILLA ALLENDE-DR.NIEVAS",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Salud Mental",
         "Instituciones y Centros Médicos",
         "Fisioterapia y Kinesiología",
+        "Salud Mental",
         "Laboratorios"
       ],
       "especialidades": [
-        "08. SALUD MENTAL",
-        "PSICOLOGIA",
-        "CARDIOLOGIA",
-        "CLINICA MEDICA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "BIOQUIMICOS",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "GINECOLOGIA",
+        "CARDIOLOGIA",
+        "CLINICA MEDICA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "08. SALUD MENTAL",
+        "PSICOLOGIA",
         "05. LABORATORIO",
         "NUTRICION"
       ],
@@ -2053,25 +2053,26 @@
         "CLINICA MEDICA",
         "GINECOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "ALERGIA",
-        "FONOAUDIOLOGIA",
-        "NEUROCIRUGIA",
-        "NUTRICION",
-        "PEDIATRIA",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "05. LABORATORIO",
-        "08. SALUD MENTAL",
-        "CIRUGIA GENERAL PEDIATRICA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "BIOQUIMICOS",
         "ENDOCRINOLOGIA",
         "FLEBOLOGIA",
         "HEMATOLOGIA",
         "NEUMONOLOGIA",
         "OBSTETRICIA",
         "PSICOLOGIA",
+        "BIOQUIMICOS",
+        "ALERGIA",
+        "FONOAUDIOLOGIA",
+        "NEUROCIRUGIA",
+        "NUTRICION",
+        "PEDIATRIA",
+        "REUMATOLOGIA",
+        "UROLOGIA",
         "CIRUGIA GENERAL",
         "OFTALMOLOGIA",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "05. LABORATORIO",
+        "08. SALUD MENTAL",
+        "CIRUGIA GENERAL PEDIATRICA",
         "ANATOMIA PATOLOGICA",
         "CARDIOLOGIA",
         "DERMATOLOGIA",
@@ -2079,8 +2080,7 @@
         "GASTROENTEROLOGIA PEDIATRICA",
         "NEUMONOLOGIA PEDIATRICA",
         "NEUROLOGIA",
-        "REUMATOLOGIA",
-        "UROLOGIA"
+        "01. INSTITUCIONES Y CENTROS MEDICOS"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -2195,12 +2195,12 @@
       "nombre": "CENTRO PRIV DE DIAGNOSTICO POR IMAGENES ARROYITO",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Diagnóstico por Imágenes",
-        "Instituciones y Centros Médicos"
+        "Instituciones y Centros Médicos",
+        "Diagnóstico por Imágenes"
       ],
       "especialidades": [
-        "04. DIAGNOSTICO POR IMAGENES",
-        "OFTALMOLOGIA"
+        "OFTALMOLOGIA",
+        "04. DIAGNOSTICO POR IMAGENES"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -2223,15 +2223,11 @@
       "tipos": [
         "Instituciones y Centros Médicos",
         "Laboratorios",
-        "Fisioterapia y Kinesiología",
         "Salud Mental",
+        "Fisioterapia y Kinesiología",
         "Diagnóstico por Imágenes"
       ],
       "especialidades": [
-        "GINECOLOGIA",
-        "NUTRICION",
-        "PSICOLOGIA",
-        "UROLOGIA",
         "PSIQUIATRIA",
         "05. LABORATORIO",
         "BIOQUIMICOS",
@@ -2240,25 +2236,29 @@
         "NEUMONOLOGIA PEDIATRICA",
         "OBSTETRICIA",
         "PEDIATRIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "CARDIOLOGIA",
+        "MEDICINA FAMILIAR",
+        "NEUROCIRUGIA",
+        "08. SALUD MENTAL",
+        "ALERGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "FLEBOLOGIA",
         "NEFROLOGIA",
-        "OFTALMOLOGIA",
-        "08. SALUD MENTAL",
-        "ALERGIA",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "CIRUGIA GENERAL",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
         "ANATOMIA PATOLOGICA",
         "CLINICA MEDICA",
         "DERMATOLOGIA",
         "NEONATOLOGIA",
         "NEUMONOLOGIA",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "CIRUGIA GENERAL",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
-        "CARDIOLOGIA",
-        "MEDICINA FAMILIAR",
-        "NEUROCIRUGIA"
+        "OFTALMOLOGIA",
+        "GINECOLOGIA",
+        "NUTRICION",
+        "PSICOLOGIA",
+        "UROLOGIA"
       ],
       "especialidadesMedicas": [
         "Anatomia Patologica",
@@ -2297,15 +2297,15 @@
       "nombre": "CENTRO PRIVADO DE DIAGNOSTICO LESCANO",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Diagnóstico por Imágenes",
-        "Instituciones y Centros Médicos"
+        "Instituciones y Centros Médicos",
+        "Diagnóstico por Imágenes"
       ],
       "especialidades": [
+        "OBSTETRICIA",
+        "DERMATOLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "GINECOLOGIA",
-        "DERMATOLOGIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "OBSTETRICIA"
+        "01. INSTITUCIONES Y CENTROS MEDICOS"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -2354,8 +2354,8 @@
         "Instituciones y Centros Médicos"
       ],
       "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "OFTALMOLOGIA"
+        "OFTALMOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -2379,8 +2379,8 @@
         "Instituciones y Centros Médicos"
       ],
       "especialidades": [
-        "OFTALMOLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "OFTALMOLOGIA",
         "ALERGIA"
       ],
       "especialidadesMedicas": [
@@ -2406,18 +2406,24 @@
       "nombre": "CENTRO PRIVADO SALUD S.R.L.",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Fisioterapia y Kinesiología",
         "Instituciones y Centros Médicos",
+        "Fisioterapia y Kinesiología",
+        "Diagnóstico por Imágenes",
         "Laboratorios",
-        "Salud Mental",
-        "Diagnóstico por Imágenes"
+        "Salud Mental"
       ],
       "especialidades": [
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "CARDIOLOGIA",
         "DERMATOLOGIA",
         "INMUNOLOGIA",
         "OFTALMOLOGIA",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "CARDIOLOGIA",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "ALERGIA",
+        "ANATOMIA PATOLOGICA",
+        "CLINICA MEDICA",
+        "PSIQUIATRIA",
+        "FLEBOLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "05. LABORATORIO",
         "08. SALUD MENTAL",
@@ -2425,12 +2431,6 @@
         "ENDOCRINOLOGIA",
         "FONOAUDIOLOGIA",
         "PEDIATRIA",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "ALERGIA",
-        "ANATOMIA PATOLOGICA",
-        "CLINICA MEDICA",
-        "PSIQUIATRIA",
-        "FLEBOLOGIA",
         "CIRUGIA GENERAL",
         "GINECOLOGIA",
         "NUTRICION",
@@ -2625,30 +2625,6 @@
       "ordenPrioridad": 9999
     },
     {
-      "id": 15387,
-      "nombre": "CLINICA DE OJOS REYES GIOBELLINA",
-      "tipo": "Instituciones y Centros Médicos",
-      "tipos": [
-        "Instituciones y Centros Médicos"
-      ],
-      "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS"
-      ],
-      "especialidadesMedicas": [],
-      "plan": [
-        "Plan Coral",
-        "Plan Integral",
-        "Plan Máximo"
-      ],
-      "ciudad": "Cordoba",
-      "direccion": "Juan Sarachaga 768, Piso 1",
-      "telefono": "08105550034",
-      "lat": null,
-      "lng": null,
-      "destacado": false,
-      "ordenPrioridad": 9999
-    },
-    {
       "id": 13341,
       "nombre": "CLINICA DE OJOS REYES GIOBELLINA",
       "tipo": "Instituciones y Centros Médicos",
@@ -2673,6 +2649,30 @@
       "ordenPrioridad": 9999
     },
     {
+      "id": 15387,
+      "nombre": "CLINICA DE OJOS REYES GIOBELLINA",
+      "tipo": "Instituciones y Centros Médicos",
+      "tipos": [
+        "Instituciones y Centros Médicos"
+      ],
+      "especialidades": [
+        "01. INSTITUCIONES Y CENTROS MEDICOS"
+      ],
+      "especialidadesMedicas": [],
+      "plan": [
+        "Plan Coral",
+        "Plan Integral",
+        "Plan Máximo"
+      ],
+      "ciudad": "Cordoba",
+      "direccion": "Juan Sarachaga 768, Piso 1",
+      "telefono": "08105550034",
+      "lat": null,
+      "lng": null,
+      "destacado": false,
+      "ordenPrioridad": 9999
+    },
+    {
       "id": 14376,
       "nombre": "CLINICA DE OJOS REYES-GIOBELLINA",
       "tipo": "Instituciones y Centros Médicos",
@@ -2680,8 +2680,8 @@
         "Instituciones y Centros Médicos"
       ],
       "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "OFTALMOLOGIA"
+        "OFTALMOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -2708,21 +2708,21 @@
       ],
       "especialidades": [
         "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "INFECTOLOGIA",
+        "ONCOLOGIA",
+        "VASCULAR PERIFERICO",
         "NEUROLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "CARDIOLOGIA",
         "UROLOGIA",
-        "GASTROENTEROLOGIA",
         "CIRUGIA DE TORAX",
         "CIRUGIA GENERAL",
         "CIRUGIA GENERAL PEDIATRICA",
         "GINECOLOGIA",
         "NUTRICION",
-        "INFECTOLOGIA",
-        "ONCOLOGIA",
-        "VASCULAR PERIFERICO",
         "NEUROCIRUGIA",
+        "GASTROENTEROLOGIA",
         "05. LABORATORIO",
         "CIRUGIA CARDIOVASCULAR",
         "CLINICA MEDICA",
@@ -2803,10 +2803,10 @@
       "especialidades": [
         "MEDICINA GENERAL",
         "VASCULAR PERIFERICO",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "ANESTESISTA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "CARDIOLOGIA"
       ],
       "especialidadesMedicas": [],
@@ -2839,18 +2839,18 @@
         "CARDIOLOGIA",
         "DERMATOLOGIA",
         "FONOAUDIOLOGIA",
-        "ANATOMIA PATOLOGICA",
-        "PEDIATRIA",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "NUTRICION",
         "OFTALMOLOGIA",
-        "CLINICA MEDICA",
-        "GASTROENTEROLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "GINECOLOGIA",
         "NEFROLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "UROLOGIA"
+        "UROLOGIA",
+        "ANATOMIA PATOLOGICA",
+        "PEDIATRIA",
+        "CLINICA MEDICA",
+        "GASTROENTEROLOGIA"
       ],
       "especialidadesMedicas": [
         "Cardiologia",
@@ -2886,14 +2886,14 @@
       "nombre": "CLINICA PRIVADA CAVISACATE - V. MARIA DEL RIO SECO",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Laboratorios",
-        "Instituciones y Centros Médicos"
+        "Instituciones y Centros Médicos",
+        "Laboratorios"
       ],
       "especialidades": [
-        "05. LABORATORIO",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "CIRUGIA GENERAL",
-        "PEDIATRIA"
+        "PEDIATRIA",
+        "05. LABORATORIO"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -2916,9 +2916,9 @@
       "tipos": [
         "Instituciones y Centros Médicos",
         "Diagnóstico por Imágenes",
-        "Laboratorios",
+        "Fisioterapia y Kinesiología",
         "Salud Mental",
-        "Fisioterapia y Kinesiología"
+        "Laboratorios"
       ],
       "especialidades": [
         "01. INSTITUCIONES Y CENTROS MEDICOS",
@@ -2926,16 +2926,16 @@
         "CARDIOLOGIA",
         "CIRUGIA GENERAL",
         "MEDICINA GENERAL",
-        "OFTALMOLOGIA",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "DERMATOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "OFTALMOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
-        "05. LABORATORIO",
         "08. SALUD MENTAL",
+        "GINECOLOGIA",
         "OBSTETRICIA",
         "PEDIATRIA",
-        "DERMATOLOGIA",
-        "GINECOLOGIA",
-        "06. FISIOTERAPIA Y KINESIOLOGIA"
+        "05. LABORATORIO"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -3004,24 +3004,24 @@
       "nombre": "CLINICA PRIVADA DE ESPECIALIDADES DE V. MARIA SRL",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Instituciones y Centros Médicos",
         "Laboratorios",
+        "Instituciones y Centros Médicos",
         "Fisioterapia y Kinesiología"
       ],
       "especialidades": [
-        "FONOAUDIOLOGIA",
+        "05. LABORATORIO",
+        "NEUROLOGIA",
+        "OFTALMOLOGIA",
         "CARDIOLOGIA",
         "DERMATOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "TRAUMATOLOGIA Y ORTOPEDIA",
-        "05. LABORATORIO",
-        "NEUROLOGIA",
-        "OFTALMOLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "GINECOLOGIA",
         "CLINICA MEDICA",
         "OBSTETRICIA",
         "PEDIATRIA",
+        "FONOAUDIOLOGIA",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "CIRUGIA GENERAL",
         "ENDOCRINOLOGIA"
@@ -3086,13 +3086,7 @@
         "DERMATOLOGIA",
         "INMUNOLOGIA",
         "NEUROLOGIA",
-        "DIABETOLOGIA",
-        "FONOAUDIOLOGIA",
-        "OFTALMOLOGIA",
         "PEDIATRIA",
-        "CIRUGIA GENERAL",
-        "GINECOLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
         "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
         "ALERGIA",
@@ -3100,16 +3094,22 @@
         "NEFROLOGIA",
         "NEUMONOLOGIA",
         "NUTRICION",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "ENDOCRINOLOGIA",
-        "OBSTETRICIA",
-        "VASCULAR PERIFERICO",
         "ANATOMIA PATOLOGICA",
         "CLINICA MEDICA",
         "GASTROENTEROLOGIA",
         "INFECTOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
-        "UROLOGIA"
+        "UROLOGIA",
+        "DIABETOLOGIA",
+        "FONOAUDIOLOGIA",
+        "OFTALMOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "ENDOCRINOLOGIA",
+        "OBSTETRICIA",
+        "VASCULAR PERIFERICO",
+        "CIRUGIA GENERAL",
+        "GINECOLOGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)"
       ],
       "especialidadesMedicas": [
         "Anatomia Patologica",
@@ -3149,13 +3149,18 @@
       "nombre": "CLINICA PRIVADA DEAN FUNES S.R.L.",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
+        "Instituciones y Centros Médicos",
         "Diagnóstico por Imágenes",
         "Fisioterapia y Kinesiología",
-        "Instituciones y Centros Médicos",
         "Laboratorios",
         "Salud Mental"
       ],
       "especialidades": [
+        "MEDICINA GENERAL",
+        "ANATOMIA PATOLOGICA",
+        "FONOAUDIOLOGIA",
+        "ONCOLOGIA",
+        "PEDIATRIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "CARDIOLOGIA",
@@ -3166,11 +3171,6 @@
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "GINECOLOGIA",
         "NEFROLOGIA",
-        "ANATOMIA PATOLOGICA",
-        "FONOAUDIOLOGIA",
-        "ONCOLOGIA",
-        "PEDIATRIA",
-        "MEDICINA GENERAL",
         "05. LABORATORIO",
         "08. SALUD MENTAL",
         "BIOQUIMICOS",
@@ -3233,15 +3233,15 @@
       "nombre": "CLINICA PRIVADA PASTEUR",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
+        "Instituciones y Centros Médicos",
         "Laboratorios",
         "Salud Mental",
-        "Instituciones y Centros Médicos",
         "Diagnóstico por Imágenes"
       ],
       "especialidades": [
+        "OFTALMOLOGIA",
         "05. LABORATORIO",
         "08. SALUD MENTAL",
-        "OFTALMOLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES"
       ],
@@ -3298,21 +3298,21 @@
       "especialidades": [
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "CARDIOLOGIA",
+        "CLINICA MEDICA",
+        "ONCOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "ALERGIA",
         "INFECTOLOGIA",
         "MEDICINA INTERNA",
         "NEUROCIRUGIA",
         "UROLOGIA",
-        "ANATOMIA PATOLOGICA",
-        "BIOQUIMICOS",
-        "CARDIOLOGIA",
-        "CLINICA MEDICA",
-        "ONCOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "CIRUGIA GENERAL",
         "HEMATOLOGIA",
         "NEFROLOGIA",
+        "ANATOMIA PATOLOGICA",
+        "BIOQUIMICOS",
         "05. LABORATORIO",
         "GINECOLOGIA",
         "NUTRICION",
@@ -3360,21 +3360,12 @@
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
         "Instituciones y Centros Médicos",
-        "Laboratorios",
-        "Diagnóstico por Imágenes"
+        "Diagnóstico por Imágenes",
+        "Laboratorios"
       ],
       "especialidades": [
-        "CLINICA MEDICA",
-        "DERMATOLOGIA",
-        "NEUROCIRUGIA",
-        "UROLOGIA",
         "ANATOMIA PATOLOGICA",
         "FLEBOLOGIA",
-        "05. LABORATORIO",
-        "CIRUGIA DE TORAX",
-        "FONOAUDIOLOGIA",
-        "GASTROENTEROLOGIA",
-        "NEFROLOGIA",
         "INFECTOLOGIA",
         "NEUROLOGIA",
         "REUMATOLOGIA",
@@ -3383,9 +3374,18 @@
         "NEUMONOLOGIA",
         "PEDIATRIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
+        "05. LABORATORIO",
+        "CIRUGIA DE TORAX",
+        "FONOAUDIOLOGIA",
+        "GASTROENTEROLOGIA",
+        "NEFROLOGIA",
         "NUTRICION",
         "ONCOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "CLINICA MEDICA",
+        "DERMATOLOGIA",
+        "NEUROCIRUGIA",
+        "UROLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "ALERGIA",
         "CARDIOLOGIA",
@@ -3493,17 +3493,26 @@
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
         "Instituciones y Centros Médicos",
-        "Fisioterapia y Kinesiología",
         "Diagnóstico por Imágenes",
+        "Fisioterapia y Kinesiología",
         "Laboratorios"
       ],
       "especialidades": [
+        "MEDICINA NUCLEAR",
+        "ONCOLOGIA",
+        "UROLOGIA",
         "CIRUGIA DE CABEZA Y CUELLO",
         "HEMATOLOGIA",
         "HEMODIALISIS",
         "NEUMONOLOGIA",
         "NEUROCIRUGIA",
         "OBSTETRICIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "DIABETOLOGIA",
+        "FONOAUDIOLOGIA",
+        "NEUROLOGIA INFANTIL",
+        "PEDIATRIA",
         "CARDIOLOGIA PEDIATRICA",
         "CIRUGIA GENERAL",
         "GINECOLOGIA",
@@ -3514,6 +3523,7 @@
         "OFTALMOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "TRAUMATOLOGIA Y ORTOPEDIA",
+        "CARDIOLOGIA",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "ANATOMIA PATOLOGICA",
         "CIRUGIA DE TORAX",
@@ -3521,16 +3531,6 @@
         "DERMATOLOGIA",
         "GASTROENTEROLOGIA",
         "NEFROLOGIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "DIABETOLOGIA",
-        "FONOAUDIOLOGIA",
-        "NEUROLOGIA INFANTIL",
-        "PEDIATRIA",
-        "CARDIOLOGIA",
-        "MEDICINA NUCLEAR",
-        "ONCOLOGIA",
-        "UROLOGIA",
         "05. LABORATORIO",
         "ALERGIA",
         "CIRUGIA CARDIOVASCULAR",
@@ -3603,31 +3603,31 @@
         "Laboratorios"
       ],
       "especialidades": [
+        "NUTRICION",
         "CARDIOLOGIA",
         "CIRUGIA GENERAL PEDIATRICA",
         "DERMATOLOGIA",
         "GASTROENTEROLOGIA",
         "GINECOLOGIA",
-        "NUTRICION",
-        "CIRUGIA CARDIOVASCULAR",
-        "MEDICINA GENERAL",
-        "NEUMONOLOGIA",
-        "NEUROCIRUGIA",
-        "ONCOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "CLINICA MEDICA",
+        "NEONATOLOGIA",
+        "CIRUGIA GENERAL",
+        "DIABETOLOGIA",
+        "UROLOGIA",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
         "CIRUGIA DE TORAX",
         "INFECTOLOGIA",
         "OFTALMOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "REUMATOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "CLINICA MEDICA",
-        "NEONATOLOGIA",
         "PEDIATRIA",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "CIRUGIA GENERAL",
-        "DIABETOLOGIA",
-        "UROLOGIA",
+        "CIRUGIA CARDIOVASCULAR",
+        "MEDICINA GENERAL",
+        "NEUMONOLOGIA",
+        "NEUROCIRUGIA",
+        "ONCOLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
         "ANATOMIA PATOLOGICA",
@@ -3684,8 +3684,7 @@
         "OBSTETRICIA",
         "OFTALMOLOGIA",
         "REUMATOLOGIA",
-        "ANATOMIA PATOLOGICA",
-        "NEUROLOGIA",
+        "05. LABORATORIO",
         "CIRUGIA DE CABEZA Y CUELLO",
         "FONOAUDIOLOGIA",
         "GASTROENTEROLOGIA",
@@ -3693,24 +3692,25 @@
         "MEDICINA INTERNA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "TRAUMATOLOGIA Y ORTOPEDIA",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "DERMATOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "ONCOLOGIA",
+        "UROLOGIA",
+        "DIABETOLOGIA",
+        "HEMATOLOGIA",
+        "NEUMONOLOGIA",
+        "VASCULAR PERIFERICO",
         "CIRUGIA GENERAL",
         "MEDICINA NUCLEAR",
         "NUTRICION",
         "PEDIATRIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "05. LABORATORIO",
-        "ONCOLOGIA",
-        "UROLOGIA",
         "ALERGIA",
         "CARDIOLOGIA",
         "CLINICA MEDICA",
         "ENDOCRINOLOGIA",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "DERMATOLOGIA",
-        "DIABETOLOGIA",
-        "HEMATOLOGIA",
-        "NEUMONOLOGIA",
-        "VASCULAR PERIFERICO"
+        "ANATOMIA PATOLOGICA",
+        "NEUROLOGIA"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -3731,25 +3731,25 @@
       "nombre": "CLINICA REGIONAL ARROYITO SRL",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Diagnóstico por Imágenes",
+        "Laboratorios",
         "Instituciones y Centros Médicos",
-        "Laboratorios"
+        "Diagnóstico por Imágenes"
       ],
       "especialidades": [
+        "05. LABORATORIO",
+        "ANATOMIA PATOLOGICA",
+        "INFECTOLOGIA",
+        "MEDICINA INTERNA",
+        "ONCOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "UROLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "CARDIOLOGIA",
         "GINECOLOGIA",
         "MEDICINA GENERAL",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
-        "ANESTESISTA",
-        "INFECTOLOGIA",
-        "PEDIATRIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "UROLOGIA",
-        "ONCOLOGIA",
-        "ANATOMIA PATOLOGICA",
-        "MEDICINA INTERNA",
-        "05. LABORATORIO"
+        "ANESTESISTA",
+        "PEDIATRIA"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -3815,50 +3815,50 @@
       "nombre": "CLINICA Y MATERNIDAD DEL SOL",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Instituciones y Centros Médicos",
+        "Diagnóstico por Imágenes",
         "Laboratorios",
         "Salud Mental",
-        "Diagnóstico por Imágenes"
+        "Instituciones y Centros Médicos"
       ],
       "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
         "08. SALUD MENTAL",
-        "ALERGIA",
         "ANATOMIA PATOLOGICA",
         "CARDIOLOGIA",
-        "04. DIAGNOSTICO POR IMAGENES",
+        "CARDIOLOGIA PEDIATRICA",
         "CIRUGIA CARDIOVASCULAR",
         "CIRUGIA DE CABEZA Y CUELLO",
-        "CIRUGIA GENERAL",
-        "CIRUGIA GENERAL PEDIATRICA",
-        "CARDIOLOGIA PEDIATRICA",
-        "CLINICA MEDICA",
-        "DIABETOLOGIA INFANTIL",
-        "ENDOCRINOLOGIA",
-        "ENDOCRINOLOGIA PEDIATRICA",
-        "FLEBOLOGIA",
-        "FONOAUDIOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
         "GASTROENTEROLOGIA",
-        "GASTROENTEROLOGIA PEDIATRICA",
         "GENETICA",
         "GINECOLOGIA",
         "INFECTOLOGIA",
-        "NEONATOLOGIA",
-        "NEUROCIRUGIA INFANTIL",
-        "NEUROLOGIA INFANTIL",
-        "NUTRICION",
+        "ALERGIA",
+        "CIRUGIA GENERAL",
+        "CIRUGIA GENERAL PEDIATRICA",
         "DERMATOLOGIA",
+        "DIABETOLOGIA INFANTIL",
+        "ENDOCRINOLOGIA PEDIATRICA",
+        "FLEBOLOGIA",
+        "GASTROENTEROLOGIA PEDIATRICA",
         "NEFROLOGIA PEDIATRICA",
+        "NEONATOLOGIA",
         "NEUMONOLOGIA PEDIATRICA",
+        "FONOAUDIOLOGIA",
         "OBSTETRICIA",
         "OFTALMOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "PEDIATRIA",
         "REUMATOLOGIA",
-        "VASCULAR PERIFERICO",
         "TRAUMATOLOGIA Y ORTOPEDIA",
-        "UROLOGIA PEDIATRICA"
+        "UROLOGIA PEDIATRICA",
+        "VASCULAR PERIFERICO",
+        "NEUROLOGIA INFANTIL",
+        "PEDIATRIA",
+        "NEUROCIRUGIA INFANTIL",
+        "NUTRICION",
+        "CLINICA MEDICA",
+        "ENDOCRINOLOGIA"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -3895,8 +3895,8 @@
         "Urologia Pediatrica"
       ],
       "plan": [
-        "Plan Máximo",
-        "Plan Integral"
+        "Plan Integral",
+        "Plan Máximo"
       ],
       "ciudad": "Cordoba",
       "direccion": "Bv. Chacabuco 705, Piso 1",
@@ -3919,17 +3919,17 @@
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
-        "UROLOGIA",
-        "DERMATOLOGIA",
         "CARDIOLOGIA PEDIATRICA",
         "CLINICA MEDICA",
         "GINECOLOGIA",
+        "NEFROLOGIA",
+        "NUTRICION",
         "BIOQUIMICOS",
         "CARDIOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "TRAUMATOLOGIA Y ORTOPEDIA",
-        "NEFROLOGIA",
-        "NUTRICION",
+        "UROLOGIA",
+        "DERMATOLOGIA",
         "FLEBOLOGIA",
         "OBSTETRICIA",
         "PEDIATRIA"
@@ -3980,8 +3980,8 @@
         "Instituciones y Centros Médicos"
       ],
       "especialidades": [
-        "CLINICA MEDICA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS"
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "CLINICA MEDICA"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -3994,6 +3994,30 @@
       "telefono": "03574-480241",
       "lat": -31.1541263,
       "lng": -63.3996341,
+      "destacado": false,
+      "ordenPrioridad": 9999
+    },
+    {
+      "id": 14644,
+      "nombre": "CONSULTORIO DRA ANDERSON CAROLINA",
+      "tipo": "Odontología",
+      "tipos": [
+        "Odontología"
+      ],
+      "especialidades": [
+        "10. ODONTOLOGIA"
+      ],
+      "especialidadesMedicas": [],
+      "plan": [
+        "Plan Coral",
+        "Plan Integral",
+        "Plan Máximo"
+      ],
+      "ciudad": "San Agustin",
+      "direccion": "Uruguay 358",
+      "telefono": "3547614600",
+      "lat": null,
+      "lng": null,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -4038,30 +4062,6 @@
         "Plan Máximo"
       ],
       "ciudad": "DespeñAderos",
-      "direccion": "Uruguay 358",
-      "telefono": "3547614600",
-      "lat": null,
-      "lng": null,
-      "destacado": false,
-      "ordenPrioridad": 9999
-    },
-    {
-      "id": 14644,
-      "nombre": "CONSULTORIO DRA ANDERSON CAROLINA",
-      "tipo": "Odontología",
-      "tipos": [
-        "Odontología"
-      ],
-      "especialidades": [
-        "10. ODONTOLOGIA"
-      ],
-      "especialidadesMedicas": [],
-      "plan": [
-        "Plan Coral",
-        "Plan Integral",
-        "Plan Máximo"
-      ],
-      "ciudad": "San Agustin",
       "direccion": "Uruguay 358",
       "telefono": "3547614600",
       "lat": null,
@@ -4293,21 +4293,21 @@
         "Instituciones y Centros Médicos"
       ],
       "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "CARDIOLOGIA",
-        "NEFROLOGIA",
         "NUTRICION",
-        "GINECOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
-        "UROLOGIA",
-        "ALERGIA",
-        "DIABETOLOGIA",
-        "FLEBOLOGIA",
         "CIRUGIA GENERAL",
         "CLINICA MEDICA",
         "OFTALMOLOGIA",
         "ONCOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "ALERGIA",
+        "DIABETOLOGIA",
+        "FLEBOLOGIA",
+        "GINECOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "UROLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "CARDIOLOGIA",
+        "NEFROLOGIA",
         "NEUROLOGIA"
       ],
       "especialidadesMedicas": [],
@@ -4331,29 +4331,29 @@
       "tipos": [
         "Fisioterapia y Kinesiología",
         "Instituciones y Centros Médicos",
-        "Diagnóstico por Imágenes",
-        "Salud Mental"
+        "Salud Mental",
+        "Diagnóstico por Imágenes"
       ],
       "especialidades": [
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "DERMATOLOGIA",
+        "08. SALUD MENTAL",
+        "CIRUGIA GENERAL",
+        "CLINICA MEDICA",
+        "NEUROLOGIA INFANTIL",
+        "ONCOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "CARDIOLOGIA",
         "GINECOLOGIA",
         "OFTALMOLOGIA",
         "PSICOLOGIA",
         "PSIQUIATRIA",
-        "NEUROLOGIA INFANTIL",
-        "ONCOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES",
-        "PEDIATRIA",
         "ANATOMIA PATOLOGICA",
         "FONOAUDIOLOGIA",
         "NUTRICION",
-        "08. SALUD MENTAL",
-        "CIRUGIA GENERAL",
-        "CLINICA MEDICA"
+        "PEDIATRIA"
       ],
       "especialidadesMedicas": [
         "Anatomia Patologica",
@@ -4385,18 +4385,18 @@
       "nombre": "CONSULTORIOS MÉDICOS DRA. VIEL",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Diagnóstico por Imágenes",
         "Instituciones y Centros Médicos",
         "Laboratorios",
-        "Salud Mental"
+        "Salud Mental",
+        "Diagnóstico por Imágenes"
       ],
       "especialidades": [
-        "04. DIAGNOSTICO POR IMAGENES",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "05. LABORATORIO",
         "08. SALUD MENTAL",
         "DERMATOLOGIA",
         "FONOAUDIOLOGIA",
+        "04. DIAGNOSTICO POR IMAGENES",
         "GINECOLOGIA",
         "ANATOMIA PATOLOGICA",
         "OBSTETRICIA",
@@ -4432,10 +4432,10 @@
       ],
       "especialidades": [
         "CLINICA MEDICA",
-        "CARDIOLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "05. LABORATORIO",
         "OFTALMOLOGIA",
+        "CARDIOLOGIA",
         "NUTRICION"
       ],
       "especialidadesMedicas": [],
@@ -4457,12 +4457,21 @@
       "nombre": "CONSULTORIOS MEDICOS PRIVADOS TABLADA",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Fisioterapia y Kinesiología",
         "Instituciones y Centros Médicos",
-        "Salud Mental",
-        "Laboratorios"
+        "Laboratorios",
+        "Fisioterapia y Kinesiología",
+        "Salud Mental"
       ],
       "especialidades": [
+        "ENDOCRINOLOGIA",
+        "NEUMONOLOGIA",
+        "NUTRICION",
+        "05. LABORATORIO",
+        "ANATOMIA PATOLOGICA",
+        "CARDIOLOGIA",
+        "GINECOLOGIA",
+        "NEFROLOGIA",
+        "PSICOLOGIA",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "DIABETOLOGIA",
         "NEUROLOGIA",
@@ -4476,15 +4485,6 @@
         "BIOQUIMICOS",
         "CLINICA MEDICA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
-        "CARDIOLOGIA",
-        "GINECOLOGIA",
-        "NEFROLOGIA",
-        "PSICOLOGIA",
-        "05. LABORATORIO",
-        "ANATOMIA PATOLOGICA",
-        "ENDOCRINOLOGIA",
-        "NEUMONOLOGIA",
-        "NUTRICION",
         "DERMATOLOGIA",
         "FLEBOLOGIA"
       ],
@@ -4520,8 +4520,6 @@
         "CARDIOLOGIA",
         "DERMATOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
-        "ENDOCRINOLOGIA",
-        "CLINICA MEDICA",
         "ALERGIA",
         "FLEBOLOGIA",
         "FONOAUDIOLOGIA",
@@ -4529,8 +4527,10 @@
         "NUTRICION",
         "OFTALMOLOGIA",
         "PEDIATRIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "GINECOLOGIA"
+        "GINECOLOGIA",
+        "CLINICA MEDICA",
+        "ENDOCRINOLOGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -4561,18 +4561,11 @@
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
         "Instituciones y Centros Médicos",
-        "Diagnóstico por Imágenes",
         "Laboratorios",
-        "Fisioterapia y Kinesiología"
+        "Fisioterapia y Kinesiología",
+        "Diagnóstico por Imágenes"
       ],
       "especialidades": [
-        "ANATOMIA PATOLOGICA",
-        "CLINICA MEDICA",
-        "INMUNOLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "UROLOGIA",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "CARDIOLOGIA",
         "DERMATOLOGIA",
         "NEUROLOGIA",
         "NUTRICION",
@@ -4580,12 +4573,19 @@
         "ALERGIA",
         "OBSTETRICIA",
         "PEDIATRIA",
-        "ENDOCRINOLOGIA",
-        "OFTALMOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "ANATOMIA PATOLOGICA",
+        "CLINICA MEDICA",
+        "INMUNOLOGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "UROLOGIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "CIRUGIA GENERAL",
+        "ENDOCRINOLOGIA",
+        "OFTALMOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "CARDIOLOGIA",
         "ENDOCRINOLOGIA PEDIATRICA",
         "FLEBOLOGIA",
         "GINECOLOGIA",
@@ -4928,19 +4928,19 @@
         "CARDIOLOGIA",
         "MEDICINA INTERNA",
         "PSICOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "VASCULAR PERIFERICO",
+        "ENDOCRINOLOGIA",
+        "GINECOLOGIA",
         "08. SALUD MENTAL",
         "ALERGIA",
         "ANATOMIA PATOLOGICA",
         "DERMATOLOGIA",
         "INMUNOLOGIA",
-        "CLINICA MEDICA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
-        "VASCULAR PERIFERICO",
-        "ENDOCRINOLOGIA",
-        "GINECOLOGIA",
+        "NUTRICION",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "PEDIATRIA",
-        "NUTRICION"
+        "CLINICA MEDICA"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -5740,30 +5740,6 @@
       "ordenPrioridad": 9999
     },
     {
-      "id": 14682,
-      "nombre": "FARMACIA LIDER S.A. - B° VILLA WARCALDE",
-      "tipo": "Farmacias",
-      "tipos": [
-        "Farmacias"
-      ],
-      "especialidades": [
-        "09. FARMACIAS"
-      ],
-      "especialidadesMedicas": [],
-      "plan": [
-        "Plan Coral",
-        "Plan Integral",
-        "Plan Máximo"
-      ],
-      "ciudad": "Saldan",
-      "direccion": "Enrique Bodereau 9852 Local 1",
-      "telefono": "3514031285",
-      "lat": null,
-      "lng": null,
-      "destacado": false,
-      "ordenPrioridad": 9999
-    },
-    {
       "id": 14318,
       "nombre": "FARMACIA LIDER S.A. - B° VILLA WARCALDE",
       "tipo": "Farmacias",
@@ -5782,6 +5758,30 @@
       "ciudad": "Cordoba",
       "direccion": "José María E. Zanón 9107 local 2, Piso 1",
       "telefono": "0351-8529455",
+      "lat": null,
+      "lng": null,
+      "destacado": false,
+      "ordenPrioridad": 9999
+    },
+    {
+      "id": 14682,
+      "nombre": "FARMACIA LIDER S.A. - B° VILLA WARCALDE",
+      "tipo": "Farmacias",
+      "tipos": [
+        "Farmacias"
+      ],
+      "especialidades": [
+        "09. FARMACIAS"
+      ],
+      "especialidadesMedicas": [],
+      "plan": [
+        "Plan Coral",
+        "Plan Integral",
+        "Plan Máximo"
+      ],
+      "ciudad": "Saldan",
+      "direccion": "Enrique Bodereau 9852 Local 1",
+      "telefono": "3514031285",
       "lat": null,
       "lng": null,
       "destacado": false,
@@ -6417,8 +6417,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "BIOQUIMICOS",
-        "05. LABORATORIO"
+        "05. LABORATORIO",
+        "BIOQUIMICOS"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -6486,8 +6486,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "05. LABORATORIO",
-        "BIOQUIMICOS"
+        "BIOQUIMICOS",
+        "05. LABORATORIO"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -6509,8 +6509,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "BIOQUIMICOS",
-        "05. LABORATORIO"
+        "05. LABORATORIO",
+        "BIOQUIMICOS"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -6553,20 +6553,20 @@
       "nombre": "FUNES ESPACIO DE SALUD S.A.S",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
+        "Fisioterapia y Kinesiología",
         "Instituciones y Centros Médicos",
         "Diagnóstico por Imágenes",
-        "Fisioterapia y Kinesiología",
         "Salud Mental"
       ],
       "especialidades": [
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "NUTRICION",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "CARDIOLOGIA",
         "NEUROLOGIA",
         "OFTALMOLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "GINECOLOGIA",
-        "NUTRICION",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
         "08. SALUD MENTAL",
         "ANATOMIA PATOLOGICA",
         "FONOAUDIOLOGIA"
@@ -6654,29 +6654,29 @@
       "nombre": "GENTIUM CENTRO MEDICO PRIVADO",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Laboratorios",
         "Instituciones y Centros Médicos",
+        "Diagnóstico por Imágenes",
         "Salud Mental",
-        "Diagnóstico por Imágenes"
+        "Laboratorios"
       ],
       "especialidades": [
-        "05. LABORATORIO",
-        "CLINICA MEDICA",
-        "MEDICINA FAMILIAR",
+        "PEDIATRIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "BIOQUIMICOS",
+        "FLEBOLOGIA",
         "DERMATOLOGIA",
         "GINECOLOGIA",
         "08. SALUD MENTAL",
         "ALERGIA",
         "NUTRICION",
         "PSICOLOGIA",
+        "05. LABORATORIO",
+        "CLINICA MEDICA",
+        "MEDICINA FAMILIAR",
         "ANATOMIA PATOLOGICA",
         "OFTALMOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "BIOQUIMICOS",
-        "FLEBOLOGIA",
-        "PEDIATRIA",
         "CARDIOLOGIA",
         "UROLOGIA"
       ],
@@ -6810,10 +6810,10 @@
         "Salud Mental"
       ],
       "especialidades": [
+        "PSIQUIATRIA",
         "08. SALUD MENTAL",
-        "PSICOLOGIA",
         "FONOAUDIOLOGIA",
-        "PSIQUIATRIA"
+        "PSICOLOGIA"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -6835,9 +6835,9 @@
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
         "Instituciones y Centros Médicos",
+        "Laboratorios",
         "Diagnóstico por Imágenes",
-        "Fisioterapia y Kinesiología",
-        "Laboratorios"
+        "Fisioterapia y Kinesiología"
       ],
       "especialidades": [
         "ANATOMIA PATOLOGICA",
@@ -6852,6 +6852,11 @@
         "INFECTOLOGIA",
         "NEUROCIRUGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "ALERGIA",
+        "CIRUGIA DE TORAX",
+        "ENDOCRINOLOGIA",
+        "NEFROLOGIA",
+        "OBSTETRICIA",
         "CIRUGIA CARDIOVASCULAR",
         "CLINICA MEDICA",
         "DERMATOLOGIA",
@@ -6863,20 +6868,15 @@
         "NEUMONOLOGIA",
         "OFTALMOLOGIA",
         "VASCULAR PERIFERICO",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "ALERGIA",
-        "CIRUGIA DE TORAX",
-        "ENDOCRINOLOGIA",
-        "NEFROLOGIA",
-        "OBSTETRICIA",
         "05. LABORATORIO",
         "DIABETOLOGIA",
         "HEMODINAMIA",
         "NEONATOLOGIA",
         "NUTRICION",
-        "PEDIATRIA"
+        "PEDIATRIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "06. FISIOTERAPIA Y KINESIOLOGIA"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -6950,15 +6950,15 @@
         "TRAUMATOLOGIA Y ORTOPEDIA",
         "05. LABORATORIO",
         "ALERGIA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
         "FONOAUDIOLOGIA",
         "OFTALMOLOGIA",
+        "04. DIAGNOSTICO POR IMAGENES",
         "CARDIOLOGIA",
         "CIRUGIA GENERAL",
         "CLINICA MEDICA",
-        "UROLOGIA",
         "DERMATOLOGIA",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "UROLOGIA",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "PEDIATRIA"
       ],
@@ -7319,22 +7319,12 @@
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
         "Instituciones y Centros Médicos",
-        "Laboratorios",
         "Diagnóstico por Imágenes",
         "Fisioterapia y Kinesiología",
-        "Salud Mental"
+        "Salud Mental",
+        "Laboratorios"
       ],
       "especialidades": [
-        "CARDIOLOGIA",
-        "CIRUGIA GENERAL",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
-        "05. LABORATORIO",
-        "CIRUGIA CARDIOVASCULAR",
-        "CIRUGIA DE CABEZA Y CUELLO",
-        "DIABETOLOGIA",
-        "ENDOCRINOLOGIA",
-        "NEUROLOGIA INFANTIL",
-        "VASCULAR PERIFERICO",
         "GASTROENTEROLOGIA",
         "MEDICINA INTERNA",
         "REUMATOLOGIA",
@@ -7342,6 +7332,13 @@
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "08. SALUD MENTAL",
         "FONOAUDIOLOGIA",
+        "05. LABORATORIO",
+        "CIRUGIA CARDIOVASCULAR",
+        "CIRUGIA DE CABEZA Y CUELLO",
+        "DIABETOLOGIA",
+        "ENDOCRINOLOGIA",
+        "NEUROLOGIA INFANTIL",
+        "VASCULAR PERIFERICO",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "ALERGIA",
         "NEUMONOLOGIA",
@@ -7349,6 +7346,9 @@
         "OFTALMOLOGIA",
         "PEDIATRIA",
         "PSICOLOGIA",
+        "CARDIOLOGIA",
+        "CIRUGIA GENERAL",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "ANATOMIA PATOLOGICA",
         "CARDIOLOGIA PEDIATRICA",
         "DERMATOLOGIA",
@@ -7414,11 +7414,11 @@
       ],
       "especialidades": [
         "NEUROCIRUGIA",
-        "CARDIOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "08. SALUD MENTAL",
         "NEUMONOLOGIA",
         "MEDICINA GENERAL",
-        "08. SALUD MENTAL",
+        "CARDIOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES",
         "CIRUGIA GENERAL",
@@ -7447,8 +7447,8 @@
         "Instituciones y Centros Médicos",
         "Laboratorios",
         "Salud Mental",
-        "Fisioterapia y Kinesiología",
-        "Diagnóstico por Imágenes"
+        "Diagnóstico por Imágenes",
+        "Fisioterapia y Kinesiología"
       ],
       "especialidades": [
         "01. INSTITUCIONES Y CENTROS MEDICOS",
@@ -7456,13 +7456,18 @@
         "08. SALUD MENTAL",
         "FONOAUDIOLOGIA",
         "OBSTETRICIA",
-        "ALERGIA",
-        "NEUMONOLOGIA",
-        "NUTRICION",
         "CARDIOLOGIA",
         "DERMATOLOGIA",
         "OFTALMOLOGIA",
         "UROLOGIA",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "CLINICA MEDICA",
+        "ENDOCRINOLOGIA",
+        "NEUROCIRUGIA",
+        "PEDIATRIA",
+        "ALERGIA",
+        "NEUMONOLOGIA",
+        "NUTRICION",
         "ANATOMIA PATOLOGICA",
         "GASTROENTEROLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
@@ -7471,12 +7476,7 @@
         "CIRUGIA GENERAL",
         "GINECOLOGIA",
         "INMUNOLOGIA",
-        "PSICOLOGIA",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "CLINICA MEDICA",
-        "ENDOCRINOLOGIA",
-        "NEUROCIRUGIA",
-        "PEDIATRIA"
+        "PSICOLOGIA"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -7520,8 +7520,8 @@
       ],
       "especialidades": [
         "OFTALMOLOGIA",
-        "05. LABORATORIO",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "05. LABORATORIO",
         "04. DIAGNOSTICO POR IMAGENES"
       ],
       "especialidadesMedicas": [
@@ -7562,28 +7562,28 @@
       "nombre": "INSTITUTO MOSSE",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Salud Mental",
         "Instituciones y Centros Médicos",
         "Laboratorios",
+        "Salud Mental",
         "Diagnóstico por Imágenes"
       ],
       "especialidades": [
-        "08. SALUD MENTAL",
-        "ANATOMIA PATOLOGICA",
-        "BIOQUIMICOS",
+        "CLINICA MEDICA",
+        "DERMATOLOGIA",
+        "05. LABORATORIO",
+        "PEDIATRIA",
+        "DIABETOLOGIA",
+        "MEDICINA GENERAL",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
+        "UROLOGIA",
         "GINECOLOGIA",
         "MEDICINA INTERNA",
         "NEFROLOGIA",
         "NUTRICION",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "CLINICA MEDICA",
-        "DERMATOLOGIA",
-        "DIABETOLOGIA",
-        "MEDICINA GENERAL",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
-        "UROLOGIA",
-        "05. LABORATORIO",
-        "PEDIATRIA",
+        "08. SALUD MENTAL",
+        "ANATOMIA PATOLOGICA",
+        "BIOQUIMICOS",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "04. DIAGNOSTICO POR IMAGENES",
         "CARDIOLOGIA",
@@ -7718,8 +7718,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "05. LABORATORIO",
-        "BIOQUIMICOS"
+        "BIOQUIMICOS",
+        "05. LABORATORIO"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -7955,14 +7955,13 @@
       "ordenPrioridad": 9999
     },
     {
-      "id": 15491,
+      "id": 13456,
       "nombre": "LABORATORIOS BIOCON S.A.",
       "tipo": "Laboratorios",
       "tipos": [
         "Laboratorios"
       ],
       "especialidades": [
-        "BIOQUIMICOS",
         "05. LABORATORIO"
       ],
       "especialidadesMedicas": [],
@@ -7972,10 +7971,10 @@
         "Plan Máximo"
       ],
       "ciudad": "Cordoba",
-      "direccion": "Vélez Sarsfield 694, Piso 1",
+      "direccion": "SAN JOSE DE CALASANZ 258, Piso 1",
       "telefono": "3515524304",
-      "lat": null,
-      "lng": null,
+      "lat": -31.4153778,
+      "lng": -64.1972385,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -8004,13 +8003,14 @@
       "ordenPrioridad": 9999
     },
     {
-      "id": 13456,
+      "id": 15491,
       "nombre": "LABORATORIOS BIOCON S.A.",
       "tipo": "Laboratorios",
       "tipos": [
         "Laboratorios"
       ],
       "especialidades": [
+        "BIOQUIMICOS",
         "05. LABORATORIO"
       ],
       "especialidadesMedicas": [],
@@ -8020,10 +8020,10 @@
         "Plan Máximo"
       ],
       "ciudad": "Cordoba",
-      "direccion": "SAN JOSE DE CALASANZ 258, Piso 1",
+      "direccion": "Vélez Sarsfield 694, Piso 1",
       "telefono": "3515524304",
-      "lat": -31.4153778,
-      "lng": -64.1972385,
+      "lat": null,
+      "lng": null,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -8134,8 +8134,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "05. LABORATORIO",
-        "BIOQUIMICOS"
+        "BIOQUIMICOS",
+        "05. LABORATORIO"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -8255,8 +8255,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "05. LABORATORIO",
-        "BIOQUIMICOS"
+        "BIOQUIMICOS",
+        "05. LABORATORIO"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -8337,8 +8337,8 @@
         "Salud Mental"
       ],
       "especialidades": [
-        "08. SALUD MENTAL",
-        "PSICOLOGIA"
+        "PSICOLOGIA",
+        "08. SALUD MENTAL"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -8458,16 +8458,16 @@
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
         "Instituciones y Centros Médicos",
-        "Fisioterapia y Kinesiología",
         "Diagnóstico por Imágenes",
+        "Fisioterapia y Kinesiología",
         "Laboratorios",
         "Salud Mental"
       ],
       "especialidades": [
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "PSICOLOGIA",
+        "ENDOCRINOLOGIA",
+        "PEDIATRIA",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "MEDICINA INTERNA",
         "CLINICA MEDICA",
         "DERMATOLOGIA",
         "FONOAUDIOLOGIA",
@@ -8477,10 +8477,10 @@
         "GINECOLOGIA",
         "NUTRICION",
         "OFTALMOLOGIA",
-        "ENDOCRINOLOGIA",
-        "PEDIATRIA",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "MEDICINA INTERNA",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "PSICOLOGIA",
         "05. LABORATORIO",
         "08. SALUD MENTAL",
         "ANATOMIA PATOLOGICA"
@@ -9050,8 +9050,8 @@
         "Salud Mental"
       ],
       "especialidades": [
-        "08. SALUD MENTAL",
-        "PSICOLOGIA"
+        "PSICOLOGIA",
+        "08. SALUD MENTAL"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -9075,8 +9075,8 @@
         "Laboratorios"
       ],
       "especialidades": [
-        "BIOQUIMICOS",
-        "05. LABORATORIO"
+        "05. LABORATORIO",
+        "BIOQUIMICOS"
       ],
       "especialidadesMedicas": [],
       "plan": [
@@ -9086,9 +9086,9 @@
       ],
       "ciudad": "Alta Gracia",
       "direccion": "Lepri 336",
-      "telefono": "351-2429147",
-      "lat": null,
-      "lng": null,
+      "telefono": "03547-421931",
+      "lat": -31.6543389,
+      "lng": -64.4331638,
       "destacado": false,
       "ordenPrioridad": 9999
     },
@@ -9125,12 +9125,12 @@
         "Salud Mental"
       ],
       "especialidades": [
+        "DERMATOLOGIA",
+        "NUTRICION",
         "CARDIOLOGIA PEDIATRICA",
         "FONOAUDIOLOGIA",
-        "NUTRICION",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "PSICOLOGIA",
-        "DERMATOLOGIA",
         "08. SALUD MENTAL",
         "PEDIATRIA",
         "TRAUMATOLOGIA Y ORTOPEDIA"
@@ -9160,8 +9160,8 @@
         "Instituciones y Centros Médicos",
         "Diagnóstico por Imágenes",
         "Laboratorios",
-        "Fisioterapia y Kinesiología",
-        "Salud Mental"
+        "Salud Mental",
+        "Fisioterapia y Kinesiología"
       ],
       "especialidades": [
         "01. INSTITUCIONES Y CENTROS MEDICOS",
@@ -9176,17 +9176,17 @@
         "OFTALMOLOGIA",
         "REUMATOLOGIA",
         "UROLOGIA",
-        "FLEBOLOGIA",
-        "NUTRICION",
+        "08. SALUD MENTAL",
+        "CLINICA MEDICA",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "MEDICINA INTERNA",
         "NEUMONOLOGIA PEDIATRICA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "08. SALUD MENTAL",
-        "CLINICA MEDICA",
         "ENDOCRINOLOGIA",
         "FONOAUDIOLOGIA",
         "PEDIATRIA",
+        "FLEBOLOGIA",
+        "NUTRICION",
         "CARDIOLOGIA",
         "CIRUGIA GENERAL",
         "GASTROENTEROLOGIA",
@@ -9340,10 +9340,6 @@
         "INMUNOLOGIA",
         "NEUROCIRUGIA",
         "VASCULAR PERIFERICO",
-        "01. INSTITUCIONES Y CENTROS MEDICOS",
-        "GINECOLOGIA",
-        "NUTRICION",
-        "UROLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "MEDICINA INTERNA",
@@ -9355,6 +9351,10 @@
         "DIABETOLOGIA",
         "ENDOCRINOLOGIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "01. INSTITUCIONES Y CENTROS MEDICOS",
+        "GINECOLOGIA",
+        "NUTRICION",
+        "UROLOGIA",
         "BIOQUIMICOS",
         "GASTROENTEROLOGIA",
         "HEMATOLOGIA",
@@ -9451,8 +9451,8 @@
         "REUMATOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
         "UROLOGIA",
-        "NEUMONOLOGIA PEDIATRICA",
-        "ENDOCRINOLOGIA"
+        "ENDOCRINOLOGIA",
+        "NEUMONOLOGIA PEDIATRICA"
       ],
       "especialidadesMedicas": [
         "Alergia",
@@ -9538,9 +9538,9 @@
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
         "Instituciones y Centros Médicos",
+        "Laboratorios",
         "Diagnóstico por Imágenes",
         "Fisioterapia y Kinesiología",
-        "Laboratorios",
         "Salud Mental"
       ],
       "especialidades": [
@@ -9548,22 +9548,22 @@
         "CLINICA MEDICA",
         "INFECTOLOGIA",
         "PSICOLOGIA",
-        "04. DIAGNOSTICO POR IMAGENES",
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "GASTROENTEROLOGIA",
-        "GINECOLOGIA",
-        "05. LABORATORIO",
-        "OFTALMOLOGIA",
-        "TRAUMATOLOGIA Y ORTOPEDIA",
         "CARDIOLOGIA",
         "FONOAUDIOLOGIA",
         "OBSTETRICIA",
         "PSIQUIATRIA",
+        "05. LABORATORIO",
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "CIRUGIA GENERAL",
         "MEDICINA GENERAL",
         "NEFROLOGIA",
         "UROLOGIA",
+        "04. DIAGNOSTICO POR IMAGENES",
+        "06. FISIOTERAPIA Y KINESIOLOGIA",
+        "GASTROENTEROLOGIA",
+        "GINECOLOGIA",
+        "OFTALMOLOGIA",
+        "TRAUMATOLOGIA Y ORTOPEDIA",
         "08. SALUD MENTAL",
         "ANATOMIA PATOLOGICA",
         "NEUROCIRUGIA",
@@ -9605,23 +9605,23 @@
       "nombre": "SANATORIO PRIVADO DEL INTERIOR S.R.L",
       "tipo": "Instituciones y Centros Médicos",
       "tipos": [
-        "Diagnóstico por Imágenes",
         "Instituciones y Centros Médicos",
+        "Diagnóstico por Imágenes",
         "Laboratorios"
       ],
       "especialidades": [
+        "CIRUGIA DE TORAX",
+        "GINECOLOGIA",
+        "INFECTOLOGIA",
+        "OTORRINOLARINGOLOGIA (O.R.L.)",
+        "DIABETOLOGIA",
+        "NEFROLOGIA",
+        "NEUROLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "NEUMONOLOGIA",
         "NEUROCIRUGIA",
         "ONCOLOGIA",
         "PEDIATRIA",
-        "DIABETOLOGIA",
-        "NEFROLOGIA",
-        "NEUROLOGIA",
-        "GINECOLOGIA",
-        "INFECTOLOGIA",
-        "OTORRINOLARINGOLOGIA (O.R.L.)",
-        "CIRUGIA DE TORAX",
         "CIRUGIA GENERAL",
         "DERMATOLOGIA",
         "NUTRICION",
@@ -9690,23 +9690,24 @@
         "01. INSTITUCIONES Y CENTROS MEDICOS",
         "06. FISIOTERAPIA Y KINESIOLOGIA",
         "CIRUGIA GENERAL",
+        "ALERGIA",
+        "CLINICA MEDICA",
+        "FONOAUDIOLOGIA",
+        "NEUROCIRUGIA",
+        "ONCOLOGIA",
         "DIABETOLOGIA",
         "ENDOCRINOLOGIA",
         "HEMATOLOGIA",
         "HEMODINAMIA",
         "NEFROLOGIA",
         "OFTALMOLOGIA",
-        "ALERGIA",
-        "CLINICA MEDICA",
-        "FONOAUDIOLOGIA",
-        "NEUROCIRUGIA",
-        "ONCOLOGIA",
         "08. SALUD MENTAL",
         "DERMATOLOGIA",
         "INFECTOLOGIA",
         "OBSTETRICIA",
         "OTORRINOLARINGOLOGIA (O.R.L.)",
         "REUMATOLOGIA",
+        "CARDIOLOGIA",
         "TRAUMATOLOGIA Y ORTOPEDIA",
         "UROLOGIA",
         "ANATOMIA PATOLOGICA",
@@ -9714,7 +9715,6 @@
         "CIRUGIA CARDIOVASCULAR",
         "GASTROENTEROLOGIA",
         "PEDIATRIA",
-        "CARDIOLOGIA",
         "04. DIAGNOSTICO POR IMAGENES",
         "05. LABORATORIO",
         "FLEBOLOGIA",
@@ -9758,9 +9758,9 @@
         "Salud Mental"
       ],
       "especialidades": [
-        "PSIQUIATRIA",
         "PSICOLOGIA",
-        "08. SALUD MENTAL"
+        "08. SALUD MENTAL",
+        "PSIQUIATRIA"
       ],
       "especialidadesMedicas": [
         "Otorrinolaringologia (O.R.L.)",
@@ -10504,12 +10504,12 @@
       "nombre": "TERAPIA INTEGRALES",
       "tipo": "Fisioterapia y Kinesiología",
       "tipos": [
-        "Fisioterapia y Kinesiología",
-        "Salud Mental"
+        "Salud Mental",
+        "Fisioterapia y Kinesiología"
       ],
       "especialidades": [
-        "06. FISIOTERAPIA Y KINESIOLOGIA",
-        "08. SALUD MENTAL"
+        "08. SALUD MENTAL",
+        "06. FISIOTERAPIA Y KINESIOLOGIA"
       ],
       "especialidadesMedicas": [],
       "plan": [
